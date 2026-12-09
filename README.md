@@ -84,10 +84,4 @@ Each task is JSON and declares the files, code requirements, verification comman
 
 The path checks protect the configured repository root. The command verifier is designed for trusted local task definitions. Run untrusted candidate code inside a container or another operating-system sandbox.
 
-## Author
 
-Mohammed Ibrahim Sadiq
-
-## License
-
-MIT
